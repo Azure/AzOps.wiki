@@ -89,6 +89,6 @@ The action workflow will runs the following steps:
 * Tag Docker image with version
 * Push Docker image to Docker Hub
 
-The workflow status be found [here](https://github.com/azure/azops/actions?query=workflow%3A%22Build+container+image%22)
+Workflow status be found [here](https://github.com/azure/azops/actions?query=workflow%3A%22Build+container+image%22)
 
-The newly created Docker image can be found on [Docker Hub](https://hub.docker.com/)
+AzOps Docker images can be located on [Docker Hub](https://hub.docker.com/)
