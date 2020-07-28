@@ -92,5 +92,3 @@ The action workflow will runs the following steps:
 The workflow status be found [here](https://github.com/azure/azops/actions?query=workflow%3A%22Build+container+image%22)
 
 The newly created Docker image can be found on [Docker Hub](https://hub.docker.com/)
-
-> Please ensure these values are followed as they can affect the build process.
