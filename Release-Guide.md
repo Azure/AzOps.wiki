@@ -19,7 +19,7 @@ Review each pull request description & code to summarize the change and add it t
 
 A list of milestones can be found [here](https://github.com/Azure/AzOps/milestones) and previous release notes can be found [here](https://github.com/Azure/AzOps/releases)
 
-> At the time of writing this guide the release notes creation is not automated.
+> At the time of writing this guide the release notes creation is not yet automated.
 
 ### Close the milestone
 
