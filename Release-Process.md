@@ -23,7 +23,7 @@ A list of milestones can be found [here](https://github.com/Azure/AzOps/mileston
 
 ### Close the milestone
 
-The next stage is the close the current milestone, navigate to the [Milestones])(https://github.com/Azure/AzOps/milestones).
+The next stage is the close the current milestone, navigate to the [Milestones](https://github.com/Azure/AzOps/milestones).
 
 If there are any open Pull Requests assigned to the milestone, please move them to the next milestone before closing the current milestone.
 
