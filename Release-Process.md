@@ -1,5 +1,3 @@
-# Release Process
-
 This article has been created to support standardizing the [AzOps](https://github.com/Azure/AzOps) release process, ensuring consistency across all new releases.
 
 ## GitHub
