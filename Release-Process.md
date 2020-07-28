@@ -1,7 +1,5 @@
 This article has been created to support standardizing the [AzOps](https://github.com/Azure/AzOps) release process, ensuring consistency across all new releases.
 
-## GitHub
-
 ### Draft the release notes
 
 The first part of the release process is to draft the release notes, these will be used as a change log and provide updates to the communities.
