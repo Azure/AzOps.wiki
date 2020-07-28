@@ -11,7 +11,7 @@ Release notes are organized with the following topic areas:
 * Bugs
 * Documentation
 
-The topic areas above align with the repository labels which are assigned to every pull request. This allows us simple categorization of pull requests and easies the process of drafting the release notes.
+The topic areas above align with the repository labels which are assigned to all pull requests. This provides simple grouping of pull requests and easies the process of drafting the release notes.
 
 When a pull request is opened within the repository, it will also be assigned a milestone (Ex: Release - v0.5). This milestone can be used to filer all pull requests that are part of the new release.
 
