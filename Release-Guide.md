@@ -15,7 +15,7 @@ The topic areas above align with the repository labels which are assigned to all
 
 When a pull request is opened within the repository, it will also be assigned a milestone (Ex: Release - v0.5). This milestone can be used to filer all pull requests that are part of the new release.
 
-Review each pull request description & code modifications to summarize the change and add it to the relevant topic within the release notes.
+Review each pull request description & code to summarize the change and add it to the relevant topic within the release notes.
 
 A list of milestones can be found [here](https://github.com/Azure/AzOps/milestones) and previous release notes can be found [here](https://github.com/Azure/AzOps/releases)
 
