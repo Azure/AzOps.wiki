@@ -39,6 +39,8 @@ The project board can be found [here](https://github.com/Azure/AzOps/projects/1)
 
 The next step is to create a new branch. Within the repository, the branches are organized into three types (default / features / releases).
 
+The branches are configured with branch protection, this will block the GitHub Actions from successfully running when the new branch is created and will need to be temporarily disabled.
+
 To create the branch, switch to the default branch (main) from that create the branch with the following naming standard - 'release/v0.*'. 
 
 You can also navigate to [Branches](https://github.com/Azure/AzOps/branches) to view previous releases.
