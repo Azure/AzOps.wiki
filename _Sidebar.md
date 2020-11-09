@@ -1,4 +1,4 @@
 Guides
 
-* [Build] (https://github.com/Azure/AzOps/wiki/build-guide)
+* [Build](https://github.com/azure/azops/wiki/build-guide)
 * [Release](https://github.com/azure/azops/wiki/release-guide)
