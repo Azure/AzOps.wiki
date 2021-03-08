@@ -8,7 +8,7 @@ AzOps is rooted in the principle that **Everything in Azure is a resource** and 
 
 In that spirit, the AzOps implementation has following three tenets:
 
-![](./docs/media/implementation-scope.png)
+![](./Media/Implementation-Scope.png)
 
 ### 1. Git -> Clone -> Azure/Enterprise-Scale
 
