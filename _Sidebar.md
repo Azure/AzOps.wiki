@@ -1,7 +1,7 @@
 Guides
 
 * [Home](https://github.com/azure/azops/wiki/home)
-* [Private Feeds]((https://github.com/azure/azops/wiki/private-feeds)
+* [Private Feeds](https://github.com/azure/azops/wiki/private-feeds)
 * [Contributing](https://github.com/azure/azops/wiki/contributing)
   * [Build](https://github.com/azure/azops/wiki/build)
   * [Test](https://github.com/Azure/AzOps/wiki/test)
