@@ -1,1 +1,0 @@
-This guide has been created to support the Developer workflow
