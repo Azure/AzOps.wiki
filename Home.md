@@ -1,3 +1,1 @@
-Welcome to the AzOps wiki!
-
-**Under development**
+_This wiki is currently under development and subject to change._
