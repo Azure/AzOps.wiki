@@ -20,8 +20,6 @@ To enable debug logging for the AzOps module, please add the following configura
 
 ## GitHub Actions
 
-[TODO]
-
 To enable debug logging within GitHub Actions workflows, please visit the [Product Documentation](https://docs.github.com/en/actions/managing-workflow-runs/enabling-debug-logging)
 
 ---
