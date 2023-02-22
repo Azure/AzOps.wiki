@@ -61,13 +61,13 @@ function Install-SourceModule {
 }
 ```
 
-Update the `pull.yml` and `push.yml` workflows with the following depedency section
+Update `.github/actions/sharedSteps/action.yml` workflow with the following depedency section
 
 ```yaml
 - name: "Dependencies"
   run: |
     . .github/scripts/Install.ps1
-    Install-SourceModule -Repository "Azure/AzOps" -Branch "main"
+    Install-SourceModule -Repository "Azure/AzOps" -Branch "main" # replace this with your forks branch
     $module = Get-Module -Name AzOps -ListAvailable
     $data = Import-PowerShellDataFile -Path $module.Path
     foreach ($dependency in $data.RequiredModules) {
