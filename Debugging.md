@@ -1,15 +1,15 @@
 ## Debugging AzOps Locally - Walkthrough
 
-If you're having issues with AzOps in your CI/CD system, it can be helpful to troubleshoot locally. For this example, we're going to use VS Code as the IDE (in a Windows 10 environment). 
+If you're having issues with AzOps in your CI/CD system, it can be helpful to troubleshoot locally. For this example, we're going to use VS Code as the IDE (in a Windows 10 environment).
 
 ### Prerequisites
-> Note: In case you are using a Dev Container or Codespaces, this step is not needed as the prerequisites are already installed. 
+
 1. [Visual Studio Code](https://code.visualstudio.com/)
 1. The [PowerShell Visual Studio Extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode.PowerShell)
 1. JQ (Installing JQ from [Choco](https://community.chocolatey.org/packages/jq) using `choco install jq --verbose -y` and then add its directory (C:\ProgramData\chocolatey\lib\jq\tools) to the PATH env variable)
 
 ### Getting started
-> Note: In case you are using a Dev Container or Codespaces, this step is not needed as the prerequisites are already installed. 
+
 1. Clone the [project](https://github.com/Azure/AzOps) from GitHub and open with Visual Studio Code
 1. Run `Dependencies.ps1` from the scripts directory to install the dependant PoSH modules`
 1. Login with the correct service principal that has Management Group scope access

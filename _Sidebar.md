@@ -34,3 +34,5 @@
 * [Tests](https://github.com/azure/azops/wiki/tests)
   * [Prerelease](https://github.com/azure/azops/wiki/pre-release)
 * [Debugging](https://github.com/azure/azops/wiki/debugging)
+  * [Visual Studio Code](https://github.com/azure/azops/wiki/visual-studio-code)
+  * [PowerShell](https://github.com/azure/azops/wiki/powershell)
